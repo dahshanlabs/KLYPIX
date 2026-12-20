@@ -4,29 +4,40 @@
 
 # KLYPIX
 
-### A portable project workspace with a shared brain.
+### Save. Find. Ask AI.
 
-**Every project gets a brain.**
+Save Instagram reels, links, photos and files from your iPhone in KLYPIX spaces. Find them again, share a space with your team, or ask ChatGPT or Claude about what you saved.
 
-*One project. One shared understanding.* · Windows · English & العربية
+**[Get the iPhone app](https://klypix.com/ios)** · **[Download for Windows](https://github.com/dahshanlabs/KLYPIX/releases/latest)** · **[Sign in to Drive](https://drive.klypix.com/)**
 
-**[Download for Windows](https://github.com/dahshanlabs/KLYPIX/releases/latest)** · [klypix.com](https://klypix.com) · auto-updating
-
-<br>
-
-<img src="assets/klypix-workspace.gif" alt="A KLYPIX workspace builds on Windows: the project folder, a link, a decision, an open question, an audio file and a video sit side by side in one space. The film ends on the KLYPIX mark and One project. One shared understanding." width="880">
-
-**▶ [Watch the 1-minute film (with sound)](https://klypix.com/media/films/homeflow-v2-16x9-en.mp4)** · [Full tour, 4 min](https://klypix.com/media/films/tour-16x9-en.mp4) · [For coding teams, 40 s](https://klypix.com/media/films/sessions-16x9-en.mp4)
-
-**For developers:** [klypix-mcp](https://github.com/dahshanlabs/klypix-mcp), the open MCP server and hooks · [KLYPIX for Claude](https://github.com/dahshanlabs/klypix-plugin), the Claude plugin · [KLYPIX network](https://github.com/dahshanlabs/klypix-network), for teammates on other computers · [klypix.com/developers](https://klypix.com/developers)
+[English](https://klypix.com/) · [العربية](https://klypix.com/ar) · [Instagram](https://www.instagram.com/klypixai/)
 
 </div>
 
----
+## From a saved reel to an answer
 
-KLYPIX keeps a project's files, spatial context, evidence, decisions, corrections, and open questions together in a workspace that both people and supported AI tools can inspect.
+1. On iPhone, tap **Share** on an Instagram reel, a link, a photo or a PDF. Choose **KLYPIX**, then pick a space. You can create one on your phone without a PC.
+2. Open the space to see your saves. Invite a teammate to contribute in the space chat. Switch to the board to see the same items together. In your browser, KLYPIX Drive opens available spaces and lets you manage uploads.
+3. To ask about a save, enable AI access for an eligible space you own and [connect ChatGPT or Claude](https://klypix.com/connect). Ask in that assistant’s chat.
 
-## One product, two first-class workflows
+For example, ask “Which perfume reel shows the light behind the bottle?” When a visual reading is available, ChatGPT can use KLYPIX’s description and Claude can inspect available still frames. Some saves have only a transcript, caption or link. [See the reel example](https://klypix.com/guides/save-instagram-reels).
+
+## Continue in another assistant
+
+You worked out a checkout page in ChatGPT on your laptop. Later you open Claude on your phone. Connect both assistants to the same eligible space, with permission for ChatGPT to save and Claude to read.
+
+- In ChatGPT, ask “Save the checkout decisions and next steps in Hand-offs.”
+- In Claude, ask “Open the checkout brief in Hand-offs. What should I build next?”
+
+Hand-offs is a space you create. Only the result you ask to save passes through it. Your chat history stays in the original assistant. Enabling AI access keeps a readable copy of that space on KLYPIX servers. [How access works](https://klypix.com/guides/connect-klypix-to-chatgpt-and-claude).
+
+## Windows releases and developer tools
+
+This repository distributes KLYPIX for Windows. The desktop app gives you a portable project workspace with a shared brain.
+
+<img src="assets/klypix-workspace.gif" alt="A KLYPIX workspace builds on Windows: the project folder, a link, a decision, an open question, an audio file and a video sit side by side in one space. The film ends on the KLYPIX mark and One project. One shared understanding." width="880">
+
+**For developers:** [klypix-mcp](https://github.com/dahshanlabs/klypix-mcp), the open MCP server and hooks · [KLYPIX for Claude](https://github.com/dahshanlabs/klypix-plugin), the Claude plugin · [KLYPIX network](https://github.com/dahshanlabs/klypix-network), for teammates on other computers · [klypix.com/developers](https://klypix.com/developers)
 
 ### The project workspace
 
@@ -36,7 +47,6 @@ A `.klypix` workspace can carry the actual bytes of files, images, and whole fol
 - Work with notes, images, file previews, URL cards, `[[wikilinks]]`, and eight typed arrow relationships.
 - Open Obsidian `.canvas` files directly.
 - Export to Markdown or JSON Canvas 1.0 with embedded assets extracted alongside.
-- Capture from Windows through the remappable `Alt+Space` overlay, command palette, selected-text actions, clipboard history, dictation, and screen-aware tools.
 
 Embedded folder cards have deliberate limits: 200 MB per file and 1 GB per folder card. Cloud sharing has a separate 50 MB limit per space.
 
@@ -78,10 +88,9 @@ npx klypix-mcp git-driver install
 
 Once registered, Git hands `.klypix` merges to the KLYPIX engine. An unregistered machine falls back to a normal Git conflict rather than silently pretending the binary merged.
 
-## What ships in the Windows app
+## Windows features
 
 - **Spatial project workspace** — files, folders, previews, notes, links, typed relationships, and project-brain lenses.
-- **Capture and action layer** — overlay, command palette, text actions, clipboard history, screen capture, voice input, and document workflows.
 - **Local document AI** — local indexing and optional on-device answer models; cloud AI remains available through your configured provider.
 - **KLYPIX Drive and Share-to-Self** — a Drive portal plus encrypted phone-to-PC delivery for paired devices.
 - **Cloud sharing and collaboration** — spaces encrypted on the device before upload, web viewing, live presence, cursors, chat, and collaborator controls, with the privacy boundaries below.
@@ -89,14 +98,14 @@ Once registered, Git hands `.klypix` merges to the KLYPIX engine. An unregistere
 
 ## Privacy, honestly stated
 
-- A space reaches KLYPIX cloud storage only when you choose to share it. The file is encrypted on the device before upload.
+- The Windows app encrypts a shared space file on the device before upload. Phone-created spaces, invitations and optional AI access have different privacy boundaries. See the [privacy policy](https://klypix.com/privacy).
 - This is not a blanket end-to-end-encryption claim: space titles are stored unencrypted, the live operation log is readable by the service, and the server holds the key for email-invited collaborators.
-- What you share from your phone to KLYPIX is encrypted on the phone before upload, and the key stays on your devices. The server keeps what it needs to deliver it (account, item type, destination space, times, sending device) and keyed word fingerprints for phone search, which it can match but not read. Items sent to a space shared by email invitation are readable to KLYPIX, because KLYPIX holds that space's key.
+- For private phone-to-PC delivery, the phone encrypts the item before upload and the key stays on your devices. The server keeps what it needs to deliver it (account, item type, destination space, times, sending device) and keyed word fingerprints for phone search, which it can match but not read. Items sent to a space shared by email invitation are readable to KLYPIX, because KLYPIX holds that space's key.
 - The local file index and local answer path run on the device. Requests sent to a configured cloud model go to that provider. Screen pixels are sent only when a screen-aware feature is used and its separate permission has been granted.
 
-## Install
+## Install on Windows
 
-Download the current installer from [GitHub Releases](https://github.com/dahshanlabs/KLYPIX/releases/latest). KLYPIX currently ships as a Windows 10/11 x64 per-user application and updates through staged releases from this repository.
+Download the current installer from [GitHub Releases](https://github.com/dahshanlabs/KLYPIX/releases/latest). The desktop app runs on Windows 10/11 x64 as a per-user application and updates through staged releases from this repository.
 
 ## Boundaries worth knowing
 
@@ -104,7 +113,7 @@ Download the current installer from [GitHub Releases](https://github.com/dahshan
 - This repository is release-only. The desktop application source is proprietary; the format, MCP server, and hooks are open at [dahshanlabs/klypix-mcp](https://github.com/dahshanlabs/klypix-mcp).
 - Live agent presence, one-time session messages, and overlap warnings cross machines only with [KLYPIX network](https://klypix.com/network) installed on each computer; without it they stay on one machine. Read receipts and result reconciliation stay local either way.
 - Overlap detection matches the exact paths sessions declare and is advisory.
-- KLYPIX is a coordination and shared-understanding layer, not an agent launcher, runtime, workflow engine, model router, or replacement for Git.
+- For developer workflows, KLYPIX is a coordination and shared-understanding layer, not an agent launcher, runtime, workflow engine, model router, or replacement for Git.
 
 ---
 
