@@ -8,7 +8,7 @@
 
 Save Instagram reels, links, photos and files from your iPhone or Android phone in KLYPIX spaces. Find them again, share a space with your team, or ask ChatGPT or Claude about what you saved.
 
-**[Get the iPhone app](https://klypix.com/ios)** · **[Download for Windows](https://github.com/dahshanlabs/KLYPIX/releases/latest)** · **[Sign in to Drive](https://drive.klypix.com/)**
+**[Get the iPhone app](https://klypix.com/ios)** · **[Get the Android app](https://play.google.com/store/apps/details?id=com.klypix.android)** · **[Download for Windows](https://github.com/dahshanlabs/KLYPIX/releases/latest)** · **[Sign in to Drive](https://drive.klypix.com/)**
 
 [English](https://klypix.com/) · [العربية](https://klypix.com/ar) · [Instagram](https://www.instagram.com/klypixai/)
 
@@ -16,7 +16,7 @@ Save Instagram reels, links, photos and files from your iPhone or Android phone 
 
 ## From a saved reel to an answer
 
-1. On iPhone, tap **Share** on an Instagram reel, a link, a photo or a PDF. Choose **KLYPIX**, then pick a space. You can create one on your phone without a PC.
+1. On iPhone or Android, tap **Share** on an Instagram reel, a link, a photo or a PDF. Choose **KLYPIX**, then pick a space. You can create one on your phone without a PC.
 2. Open the space to see your saves. Invite a teammate to contribute in the space chat. Switch to the board to see the same items together. In your browser, KLYPIX Drive opens available spaces and lets you manage uploads.
 3. To ask about a save, enable AI access for an eligible space you own and [connect ChatGPT or Claude](https://klypix.com/connect). Ask in that assistant’s chat.
 
