@@ -6,7 +6,7 @@
 
 ### Save. Find. Ask AI.
 
-Save Instagram reels, links, photos and files from your iPhone in KLYPIX spaces. Find them again, share a space with your team, or ask ChatGPT or Claude about what you saved.
+Save Instagram reels, links, photos and files from your iPhone or Android phone in KLYPIX spaces. Find them again, share a space with your team, or ask ChatGPT or Claude about what you saved.
 
 **[Get the iPhone app](https://klypix.com/ios)** · **[Download for Windows](https://github.com/dahshanlabs/KLYPIX/releases/latest)** · **[Sign in to Drive](https://drive.klypix.com/)**
 
@@ -91,7 +91,7 @@ Once registered, Git hands `.klypix` merges to the KLYPIX engine. An unregistere
 ## Windows features
 
 - **Spatial project workspace** — files, folders, previews, notes, links, typed relationships, and project-brain lenses.
-- **Local document AI** — local indexing and optional on-device answer models; cloud AI remains available through your configured provider.
+- **Local document AI** — local indexing and optional on-device answer models; cloud AI in a space through your own Gemini key or the included allowance.
 - **KLYPIX Drive and Share-to-Self** — a Drive portal plus encrypted phone-to-PC delivery for paired devices.
 - **Cloud sharing and collaboration** — spaces encrypted on the device before upload, web viewing, live presence, cursors, chat, and collaborator controls, with the privacy boundaries below.
 - **English and Arabic** — Arabic includes RTL layout; a few newer panels remain English-only.
@@ -101,7 +101,7 @@ Once registered, Git hands `.klypix` merges to the KLYPIX engine. An unregistere
 - The Windows app encrypts a shared space file on the device before upload. Phone-created spaces, invitations and optional AI access have different privacy boundaries. See the [privacy policy](https://klypix.com/privacy).
 - This is not a blanket end-to-end-encryption claim: space titles are stored unencrypted, the live operation log is readable by the service, and the server holds the key for email-invited collaborators.
 - For private phone-to-PC delivery, the phone encrypts the item before upload and the key stays on your devices. The server keeps what it needs to deliver it (account, item type, destination space, times, sending device) and keyed word fingerprints for phone search, which it can match but not read. Items sent to a space shared by email invitation are readable to KLYPIX, because KLYPIX holds that space's key.
-- The local file index and local answer path run on the device. Requests sent to a configured cloud model go to that provider. Screen pixels are sent only when a screen-aware feature is used and its separate permission has been granted.
+- The local file index and local answer path run on the device. Requests sent to a configured cloud model go to that provider. From version 1.3.207, the Windows app takes a screenshot only when you press a capture button in a space.
 
 ## Install on Windows
 
