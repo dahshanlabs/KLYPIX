@@ -6,7 +6,7 @@
 
 ### Save. Find. Ask AI.
 
-Save Instagram reels, links, photos and files from your iPhone or Android phone in KLYPIX spaces. Find them again, share a space with your team, or ask ChatGPT or Claude about what you saved.
+KLYPIX is an app for saving reels, links, photos and files from your phone, then asking ChatGPT, Claude or another AI you connect about them. What you save goes into spaces, one for each idea or project, and you can share a space with other people.
 
 **[Get the iPhone app](https://klypix.com/ios)** · **[Get the Android app](https://play.google.com/store/apps/details?id=com.klypix.android)** · **[Download for Windows](https://github.com/dahshanlabs/KLYPIX/releases/latest)** · **[Sign in to Drive](https://drive.klypix.com/)**
 
@@ -18,7 +18,7 @@ Save Instagram reels, links, photos and files from your iPhone or Android phone 
 
 1. On iPhone or Android, tap **Share** on an Instagram reel, a link, a photo or a PDF. Choose **KLYPIX**, then pick a space. You can create one on your phone without a PC.
 2. Open the space to see your saves. Invite a teammate to contribute in the space chat. Switch to the board to see the same items together. In your browser, KLYPIX Drive opens available spaces and lets you manage uploads.
-3. To ask about a save, enable AI access for an eligible space you own and [connect ChatGPT or Claude](https://klypix.com/connect). Ask in that assistant’s chat.
+3. To ask about a save, enable AI access for a space you own and [connect ChatGPT, Claude, Gemini, Grok, Muse or Mistral](https://klypix.com/connect). Ask in that assistant’s chat. Google does not offer this connection to every Gemini account yet.
 
 For example, ask “Which perfume reel shows the light behind the bottle?” When a visual reading is available, ChatGPT can use KLYPIX’s description and Claude can inspect available still frames. Some saves have only a transcript, caption or link. [See the reel example](https://klypix.com/guides/save-instagram-reels).
 
@@ -33,7 +33,7 @@ Hand-offs is a space you create. Only the result you ask to save passes through 
 
 ## Windows releases and developer tools
 
-This repository distributes KLYPIX for Windows. The desktop app gives you a portable project workspace with a shared brain.
+This repository distributes KLYPIX for Windows, the desktop app for arranging a space on a board: files, folders, links, notes and the arrows between them.
 
 <img src="assets/klypix-workspace.gif" alt="A KLYPIX workspace builds on Windows: the project folder, a link, a decision, an open question, an audio file and a video sit side by side in one space. The film ends on the KLYPIX mark and One project. One shared understanding." width="880">
 
